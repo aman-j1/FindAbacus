@@ -1,0 +1,185 @@
+.watch-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 2rem;
+}
+.watch-face {
+    position: relative;
+    width: 300px;
+    height: 300px;
+    margin: 2rem auto;
+    border-radius: 50%;
+    background: linear-gradient(135deg, #1f2937, #111827);
+    border: 8px solid #374151;
+    box-shadow: 0 0 0 4px #4b5563, inset 0 0 0 2px #6b7280, 0 20px 40px rgba(0, 0, 0, 0.3);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.watch-center {
+    position: absolute;
+    width: 12px;
+    height: 12px;
+    background: #333;
+    border-radius: 50%;
+    z-index: 10;
+}
+.watch-hand {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform-origin: 50% 100%;
+    border-radius: 2px;
+    z-index: 5;
+}
+.hour-hand {
+    width: 4px;
+    height: 60px;
+    background: linear-gradient(to top, #ef4444, #dc2626);
+    margin-left: -2px;
+    margin-top: -60px;
+}
+.minute-hand {
+    width: 3px;
+    height: 80px;
+    background: linear-gradient(to top, #3b82f6, #2563eb);
+    margin-left: -1.5px;
+    margin-top: -80px;
+}
+.second-hand {
+    width: 1px;
+    height: 90px;
+    background: #10b981;
+    margin-left: -0.5px;
+    margin-top: -90px;
+    z-index: 5;
+}
+.watch-number {
+    position: absolute;
+    font-weight: bold;
+    font-size: 18px;
+    color: #333;
+    z-index: 3;
+}
+
+#timer-display {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    background: rgba(0, 0, 0, 0.8);
+    color: #10b981;
+    padding: 8px 16px;
+    border-radius: 8px;
+    font-family: 'Courier New', monospace;
+    font-size: 1.1rem;
+    font-weight: 600;
+    border: 2px solid #10b981;
+    box-shadow: 0 0 20px rgba(16, 185, 129, 0.3);
+    z-index: 15;
+}
+
+.timer-controls {
+    display: flex;
+    justify-content:center;
+    flex-direction: column;
+    gap: 2rem;
+    align-items: center;
+}
+.stop-btn {
+    background: linear-gradient(135deg, #ef4444, #dc2626);
+    color: white;
+}
+.time-input-section {
+    text-align: center;
+}
+.time-inputs {
+    display: flex;
+    gap: 1rem;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+.time-input-group {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 0.5rem;
+}
+
+.time-input-group label {
+    color: #fff;
+    font-weight: 600;
+    font-size: 0.9rem;
+}
+.time-input-group input {
+    width: 80px;
+    padding: 12px;
+    border: 2px solid rgba(255, 255, 255, 0.3);
+    border-radius: 12px;
+    background: rgba(255, 255, 255, 0.1);
+    color: #fff;
+    font-size: 1.2rem;
+    font-weight: 600;
+    text-align: center;
+    backdrop-filter: blur(10px);
+}
+
+.watch-controls {
+    display: flex;
+    gap: 1rem;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+.control-btn {
+    display: flex
+;
+    align-items: center;
+    gap: 0.5rem;
+    padding: 12px 24px;
+    border: none;
+    border-radius: 12px;
+    font-size: 1rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s 
+ease;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+    backdrop-filter: blur(10px);
+}
+
+.start-btn {
+    background: linear-gradient(135deg, #10b981, #059669);
+    color: white;
+}
+
+.reset-btn {
+    background: linear-gradient(135deg, #6b7280, #4b5563);
+    color: white;
+}
+.preset-timers{
+    text-align:center;
+}
+.preset-timers h3 {
+    color: #fff;
+    margin-bottom: 1rem;
+    font-size: 1.2rem;
+}
+
+.preset-buttons {
+    display: flex;
+    gap: 0.5rem;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+.preset-btn {
+    padding: 8px 16px;
+    background: rgba(255, 255, 255, 0.1);
+    color: #fff;
+    border: 1px solid rgba(255, 255, 255, 0.3);
+    border-radius: 8px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    font-weight: 500;
+}
